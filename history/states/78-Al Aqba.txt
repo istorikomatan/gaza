@@ -1,0 +1,19 @@
+state = { 
+	id = 78 
+	name = "STATE_78" 
+	manpower = 159018 
+	
+	state_category = city 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = JRD 
+		
+		buildings = { 
+			dockyard = 2 
+			infrastructure = 1 
+		}
+		
+		add_core_of = JRD 
+	}
+	provinces = { 116 131 132 149 153 162 165 169 177 178 181 202 204 208 209 211 217 226 227 231 235 239 244 259 260 261 263 264 283 285 289 290 300 304 319 326 }
+}

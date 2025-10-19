@@ -1,0 +1,17 @@
+state = { 
+	id = 489 
+	name = "STATE_489" 
+	manpower = 0 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = SRI 
+		
+		buildings = { 
+			dockyard = 2 
+			infrastructure = 1 
+		}
+		
+		add_core_of = SRI 
+	}
+	provinces = { 1323 5213 5214 5218 5232 5236 5241 5243 5248 5249 5251 }
+}

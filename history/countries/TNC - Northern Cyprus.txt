@@ -1,0 +1,109 @@
+﻿capital = 1
+
+oob = ""
+
+set_research_slots = 2
+
+set_convoys = 10
+
+set_stability = 0.8
+
+set_technology = {
+}
+
+set_politics = {
+
+	parties = {
+		shia_islamism = {
+			popularity = 0
+		}
+
+		communism = {
+			popularity = 0
+		}
+		
+		sunni_islamism = {
+			popularity = 0
+		}
+		
+		authoritarianism = {
+			popularity = 40
+		}
+		
+		conservatism = { 
+			popularity = 50.38
+		}
+
+		liberalism = {
+			popularity = 0
+		}
+		
+		socialism = {
+			popularity = 39.62
+		}
+		
+		monarchism = {
+			popularity = 0
+		}
+	}
+	
+	ruling_party = conservatism
+	last_election = "2010.4.18"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+create_country_leader = {
+	name = "Dervis Eroglu"
+	picture = "Dervis_Eroglu.png"
+	ideology = conservative
+}
+
+create_country_leader = {
+	name = "Mustafa Akinci"
+	picture = "TNC_Mustafa_Akinci.jpg"
+	ideology = social_democratic
+}
+
+2015.4.26 = {
+    set_politics = {
+	
+	    parties = {
+		    shia_islamism = {
+			    popularity = 0
+		    }
+
+		    communism = {
+			    popularity = 0
+		    }
+		
+		    sunni_islamism = {
+			    popularity = 0
+		    }
+		
+		    authoritarianism = {
+			    popularity = 0
+		    }
+		
+		    conservatism = { 
+			    popularity = 39.50
+		    }
+
+		    liberalism = {
+			    popularity = 0
+		    }
+		
+		    socialism = {
+			    popularity = 60.50
+		    }
+		
+		    monarchism = {
+			    popularity = 0
+		    }
+	}
+	
+	ruling_party = socialism
+	last_election = "2015.4.26"
+	election_frequency = 60
+	elections_allowed = yes
+}

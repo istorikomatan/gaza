@@ -1,0 +1,15 @@
+state = { 
+	id = 651 
+	name = "STATE_651" 
+	manpower = 168774 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = IRN 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = IRN 
+	}
+	provinces = { 3788 }
+}

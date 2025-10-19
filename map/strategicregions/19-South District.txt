@@ -1,0 +1,11 @@
+strategic_region = {
+	id = 19
+	name = "STRATEGICREGION_19"
+
+	provinces = {
+		212 664 704 4127 4133 4141 4150 
+	}
+
+	weather = {
+	}
+}

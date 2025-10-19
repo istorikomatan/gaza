@@ -1,0 +1,17 @@
+state = { 
+	id = 334 
+	name = "STATE_334" 
+	manpower = 0 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = IRA 
+		
+		buildings = { 
+			dockyard = 2 
+			infrastructure = 1 
+		}
+		
+		add_core_of = IRA 
+	}
+	provinces = { 3727 4761 4766 4772 4777 4783 4787 4791 5182 }
+}

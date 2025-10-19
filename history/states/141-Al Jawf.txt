@@ -1,0 +1,15 @@
+state = { 
+	id = 141 
+	name = "STATE_141" 
+	manpower = 440009 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = ARA 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = ARA 
+	}
+	provinces = { 38 5265 5266 5267 5268 5269 5270 5271 5274 5275 5280 5281 5282 5283 }
+}

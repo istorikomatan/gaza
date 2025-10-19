@@ -1,0 +1,86 @@
+﻿capital = 1
+
+oob = ""
+
+set_research_slots = 2
+
+set_convoys = 10
+
+set_stability = 0.8
+
+set_technology = {
+}
+
+set_politics = {
+
+	parties = {
+		conservatism = {
+			popularity = 0
+		}
+
+		communism = {
+			popularity = 0
+		}
+		
+		sunni_islamism = {
+			popularity = 0
+		}
+		
+		authoritarianism = {
+			popularity = 0
+		}
+		
+		shia_islamism = { 
+			popularity = 100
+		}
+
+		liberalism = {
+			popularity = 0
+		}
+		
+		socialism = {
+			popularity = 0
+		}
+		
+		monarchism = {
+			popularity = 0
+		}
+	}
+	
+	ruling_party = shia_islamism
+	last_election = "2010.4.30"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+create_country_leader = {
+	name = "Nouri al-Maliki"
+	picture = "Nouri_al_Maliki.png"
+	ideology = shia_islamist
+}
+
+create_country_leader = {
+	name = "Raid Fahmi"
+	picture = "Raid_Fahmi.png"
+	ideology = marxist_leninist
+}
+
+create_country_leader = {
+	name = "Izzat Ibrahim al-Douri"
+	picture = "Izzat_Ibrahim_al_Douri.png"
+	ideology = iraqi_baathism
+}
+
+create_country_leader = {
+	name = "Muqtada al-Sadr"
+	picture = "Muqtada_al_Sadr.png"
+	ideology = conservative
+}
+
+2014.9.8 = {
+    create_country_leader = {
+	    name = "Haider al-Abadi"
+	    picture = "Haider_al_Abadi.png"
+	    ideology = shia_islamist
+    }
+}

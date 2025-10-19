@@ -1,0 +1,16 @@
+state = { 
+	id = 368 
+	name = "STATE_368" 
+	manpower = 74429 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = FSA 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = FSA 
+		ISI = { set_province_controller = 5191 }
+	}
+	provinces = { 3132 5191 }
+}

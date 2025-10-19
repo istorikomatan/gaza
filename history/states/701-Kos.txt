@@ -1,0 +1,15 @@
+state = { 
+	id = 701 
+	name = "STATE_701" 
+	manpower = 33388 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = GRC 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = GRC 
+	}
+	provinces = { 3296 }
+}

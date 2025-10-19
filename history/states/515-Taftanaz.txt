@@ -1,0 +1,15 @@
+state = { 
+	id = 515 
+	name = "STATE_515" 
+	manpower = 24145 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = FSA 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = FSA 
+	}
+	provinces = { 3169 }
+}

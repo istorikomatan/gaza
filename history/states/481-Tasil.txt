@@ -1,0 +1,23 @@
+state = { 
+	id = 481 
+	name = "STATE_481" 
+	manpower = 0 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = STF 
+		
+		buildings = { 
+			dockyard = 2 
+			infrastructure = 1 
+		}
+		
+		add_core_of = STF 
+		
+		
+		2013.1.1 = { 
+			
+			SRI = { set_province_controller = 1335 }
+		}
+	}
+	provinces = { 1324 1335 1346 }
+}

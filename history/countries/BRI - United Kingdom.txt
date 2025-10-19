@@ -1,0 +1,110 @@
+﻿capital = 1
+
+oob = ""
+
+set_research_slots = 2
+
+set_convoys = 10
+
+set_stability = 0.8
+
+set_technology = {
+}
+
+set_politics = {
+
+	parties = {
+		shia_islamism = {
+			popularity = 0
+		}
+
+		communism = {
+			popularity = 0
+		}
+		
+		sunni_islamism = {
+			popularity = 0
+		}
+		
+		authoritarianism = {
+			popularity = 0
+		}
+		
+		conservatism = { 
+			popularity = 50
+		}
+
+		liberalism = {
+			popularity = 8
+		}
+		
+		socialism = {
+			popularity = 42
+		}
+		
+		monarchism = {
+			popularity = 0
+		}
+	}
+	
+	ruling_party = conservatism
+	last_election = "2010.5.6"
+	election_frequency = 60
+	elections_allowed = yes
+}
+
+create_country_leader = {
+	name = "David Cameron"
+	picture = "BRI_David_Cameron.jpg"
+	ideology = conservative
+}
+
+create_country_leader = {
+	name = "Ed Miliband"
+	picture = "Ed_Miliband.png"
+	ideology = social_democratic
+}
+
+create_country_leader = {
+	name = "Nick Clegg"
+	picture = "Nick_Clegg.png"
+	ideology = classical_liberal
+}
+
+create_country_leader = {
+	name = "Nigel Farage"
+	picture = "Nigel_Farage.png"
+	ideology = nationalist
+}
+
+2015.5.8 = {
+    create_country_leader = {
+	    name = "Tim Farron"
+	    picture = "Tim_Farron.png"
+	    ideology = classical_liberal
+    }
+}
+
+2015.9.12 = {
+    create_country_leader = {
+	    name = "Jeremy Corbyn"
+	    picture = "Jeremy_Corbyn.png"
+	    ideology = social_democratic
+    }
+}
+
+2016.7.13 = {
+    create_country_leader = {
+	    name = "Theresa May"
+	    picture = "BRI_Theresa_May.jpg"
+	    ideology = conservative
+    }
+}
+
+2016.11.28 = {
+    create_country_leader = {
+	    name = "Paul Nuttall"
+	    picture = "Paul_Nuttall.png"
+	    ideology = nationalist
+    }
+}

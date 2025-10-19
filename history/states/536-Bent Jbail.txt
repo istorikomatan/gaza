@@ -1,0 +1,15 @@
+state = { 
+	id = 536 
+	name = "STATE_536" 
+	manpower = 53000 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = HEZ 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = HEZ 
+	}
+	provinces = { 4169 4170 4171 4173 4176 4178 4182 4183 4191 }
+}

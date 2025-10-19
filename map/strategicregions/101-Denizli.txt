@@ -1,0 +1,11 @@
+strategic_region = {
+	id = 101
+	name = "STRATEGICREGION_101"
+
+	provinces = {
+		3482 4474 4747 4753 4774 4949 
+	}
+
+	weather = {
+	}
+}

@@ -1,0 +1,19 @@
+state = { 
+	id = 2 
+	name = "STATE_2" 
+	manpower = 2300 
+	
+	state_category = city 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = CYP 
+		
+		buildings = { 
+			dockyard = 2 
+			infrastructure = 1 
+		}
+		
+		add_core_of = CYP 
+	}
+	provinces = { 2466 2481 2495 2501 2510 2519 2534 2544 2551 2574 2575 2584 2589 }
+}

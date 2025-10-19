@@ -1,0 +1,21 @@
+state = { 
+	id = 564 
+	name = "STATE_564" 
+	manpower = 0 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = SRI 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = SRI 
+		
+		
+		2013.1.1 = { 
+			
+			STF = { set_province_controller = 1259 }
+		}
+	}
+	provinces = { 1147 1199 1215 1229 1245 1259 }
+}

@@ -1,0 +1,11 @@
+strategic_region = {
+	id = 104
+	name = "STRATEGICREGION_104"
+
+	provinces = {
+		1721 1743 1771 1804 1808 1840 1851 1918 1944 1959 1963 2073 2105 2169 
+	}
+
+	weather = {
+	}
+}

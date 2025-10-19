@@ -1,0 +1,15 @@
+state = { 
+	id = 615 
+	name = "STATE_615" 
+	manpower = 78189 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = TRK 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = TRK 
+	}
+	provinces = { 3621 }
+}

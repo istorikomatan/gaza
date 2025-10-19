@@ -1,0 +1,110 @@
+bookmarks = {
+	bookmark = {
+		name = "SCW2013_NAME"
+		desc = "SCW2013_DESC"
+		date = 2013.10.30.12
+		picture = "GFX_select_date_2013"
+		default_country = "SRI"
+	
+		SRI = {
+			history = SRI_SCW_DESC
+			ideology = authoritarianism
+		}
+		FSA = {
+			history = FSA_SCW_DESC
+			ideology = conservatism
+		}
+		STF = {
+			history = STF_SCW_DESC
+			ideology = conservatism
+		}
+		ALN = {
+			history = ALN_SCW_DESC
+			ideology = sunni_islamism
+		}
+		ISI = {
+			history = ISI_SCW_DESC
+			ideology = sunni_islamism
+		}
+		ROJ = {
+			history = ROJ_SCW_DESC
+			ideology = socialism		
+		}
+
+		"---"={
+			history = "OTHER_DESC"
+		}
+
+		# minors from DLC ####
+		"TRK"={
+			minor = yes
+			history = "TRK_SCW_DESC"
+			ideology = authoritarianism
+		}
+		"IRN"={
+			minor = yes
+			history = "IRN_SCW_DESC"
+			ideology = authoritarianism
+		}
+		"ARA"={
+			minor = yes
+			history = "ARA_SCW_DESC"
+			ideology = authoritarianism
+		}
+		"LBN"={
+			minor = yes
+			history = "LBN_SCW_DESC"
+			ideology = authoritarianism
+		}
+		"EGT"={
+			minor = yes
+			history = "EGT_SCW_DESC"
+			ideology = authoritarianism
+		}
+		"JRD"={
+			minor = yes
+			history = "JRD_SWC_DESC"
+			ideology = authoritarianism
+		}
+		"UNI"={
+			minor = yes
+			history = "UNI_SCW_DESC"
+			ideology = authoritarianism
+		}
+
+		"BRI"={
+			minor = yes
+			history = "BRI_SCW_DESC"
+			ideology = authoritarianism
+		}
+		
+		"RUS"={
+			minor = yes
+			history = "RUS_SCW_DESC"
+			ideology = authoritarianism
+		}
+
+		"CYP"={
+			minor = yes
+			history = "CYP_SCW_DESC"
+			ideology = authoritarianism
+		}
+		
+		"KUW"={
+			minor = yes
+			history = "KUW_SCW_DESC"
+			ideology = authoritarianism
+		}
+		
+		"RUS"={
+			minor = yes
+			history = "RUS_SCW_DESC"
+			ideology = authoritarianism
+		}
+
+		effect = {
+			randomize_weather = 12345 # <- Obligatory in every bookmark !
+			#123 = { rain_light = yes }
+		}
+	}
+}

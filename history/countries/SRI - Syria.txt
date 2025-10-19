@@ -1,0 +1,118 @@
+﻿capital = 1
+
+oob = ""
+
+set_research_slots = 2
+
+set_convoys = 10
+
+set_stability = 0.8
+
+set_technology = {
+}
+
+set_politics = {
+
+	parties = {
+		shia_islamism = {
+			popularity = 7
+		}
+
+		communism = {
+			popularity = 0
+		}
+		
+		sunni_islamism = {
+			popularity = 0
+		}
+		
+		authoritarianism = {
+			popularity = 90
+		}
+		
+		conservatism = { 
+			popularity = 0
+		}
+
+		liberalism = {
+			popularity = 3
+		}
+		
+		socialism = {
+			popularity = 0
+		}
+		
+		monarchism = {
+			popularity = 0
+		}
+	}
+	
+	ruling_party = authoritarianism
+	last_election = "2007.6.3"
+	election_frequency = 84
+	elections_allowed = yes
+}
+
+create_country_leader = {
+	name = "Bashar al-Assad"
+	picture = "Bashar_al_Assad.jpg"
+	ideology = syrian_baathism
+}
+
+create_country_leader = {
+	name = "Hassan al-Nouri"
+	picture = "Hassan_al_Nouri.png"
+	ideology = classical_liberal
+}
+
+create_country_leader = {
+	name = "Assaad Hardan"
+	picture = "Assaad_Hardan.png"
+	ideology = shia_islamist
+}
+
+2014.6.3 = {
+    ruling_party = authoritarianism
+	last_election = "2014.6.3"
+	elections_allowed = yes
+}
+
+2016.8.5 = {
+    create_country_leader = {
+	    name = "Ali Qanso"
+	    picture = "Ali_Qanso.png"
+	    ideology = shia_islamist
+    }
+}
+
+create_corps_commander = {
+	name = "Issam Zahreddine"
+	picture = "Issam_Zahreddine.png"
+	traits = {}
+	skill = 4
+	id = 1
+}
+
+create_corps_commander = {
+	name = "Maher al-Assad"
+	picture = "Maher_al-Assad.png"
+	traits = {}
+	skill = 4
+	id = 2
+}
+
+create_corps_commander = {
+	name = "Suheil al-Hassan"
+	picture = "Suheil_al-Hassan.png"
+	traits = {}
+	skill = 4
+	id = 3
+}
+
+create_corps_commander = {
+	name = "Shafiq Fayadh"
+	picture = ""
+	traits = {}
+	skill = 4
+	id = 4
+}

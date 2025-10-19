@@ -1,0 +1,100 @@
+﻿capital = 1
+
+oob = ""
+
+set_research_slots = 2
+
+set_convoys = 10
+
+set_stability = 0.8
+
+set_technology = {
+}
+
+set_politics = {
+
+	parties = {
+		shia_islamism = {
+			popularity = 0
+		}
+
+		communism = {
+			popularity = 0
+		}
+		
+		sunni_islamism = {
+			popularity = 0
+		}
+		
+		authoritarianism = {
+			popularity = 14.01
+		}
+		
+		conservatism = { 
+			popularity = 49.83
+		}
+
+		liberalism = {
+			popularity = 0
+		}
+		
+		socialism = {
+			popularity = 36.16
+		}
+		
+		monarchism = {
+			popularity = 0
+		}
+	}
+	
+	ruling_party = conservatism
+	last_election = "2007.8.10"
+	election_frequency = 84
+	elections_allowed = yes
+}
+
+create_country_leader = {
+	name = "Abdullah Gül"
+	picture = "Abdullah_Gul.jpg"
+	ideology = conservative
+}
+
+create_country_leader = {
+	name = "Mustafa Kamalak"
+	picture = "Mustafa_Kamalak.png"
+	ideology = sunni_islamist
+}
+
+create_country_leader = {
+	name = "Bayezid Osman"
+	picture = "Bayezid_Osman.png"
+	ideology = absolute_monarchist
+}
+
+create_country_leader = {
+	name = "Ekmelledin Ihsanoğlu"
+	picture = "Ekmelledin_Ihsanoglu.png"
+	ideology = social_democratic
+}
+
+create_country_leader = {
+	name = "Ekmelledin Ihsanoğlu"
+	picture = "Ekmelledin_Ihsanoglu.png"
+	ideology = nationalist
+}
+
+2014.8.27 = {
+    create_country_leader = {
+	    name = "Recep Tayyip Erdogan"
+	    picture = "Recep_Tayyip_Erdogan.jpg"
+	    ideology = conservative
+    }
+}
+
+2016.10.30 = {
+    create_country_leader = {
+	    name = "Temel Karamollaoğlu"
+	    picture = "Temel_Karamollaoglu.png"
+	    ideology = sunni_islamist
+    }
+}

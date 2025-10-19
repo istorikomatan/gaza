@@ -1,0 +1,15 @@
+state = { 
+	id = 544 
+	name = "STATE_544" 
+	manpower = 97000 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = LBN 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = LBN 
+	}
+	provinces = { 4294 4433 4439 4440 4444 4532 }
+}

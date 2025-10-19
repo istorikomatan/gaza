@@ -1,0 +1,15 @@
+state = { 
+	id = 437 
+	name = "STATE_437" 
+	manpower = 60978 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = SRI 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = SRI 
+	}
+	provinces = { 2473 2477 2520 2545 }
+}

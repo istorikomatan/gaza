@@ -1,0 +1,17 @@
+state = { 
+	id = 247 
+	name = "STATE_247" 
+	manpower = 0 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = KRG 
+		
+		buildings = { 
+			dockyard = 2 
+			infrastructure = 1 
+		}
+		
+		add_core_of = KRG 
+	}
+	provinces = { 3149 }
+}

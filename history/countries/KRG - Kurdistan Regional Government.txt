@@ -1,0 +1,72 @@
+﻿capital = 1
+
+oob = ""
+
+set_research_slots = 2
+
+set_convoys = 10
+
+set_stability = 0.8
+
+set_technology = {
+}
+
+set_politics = {
+
+	parties = {
+		shia_islamism = {
+			popularity = 0
+		}
+
+		communism = {
+			popularity = 0
+		}
+		
+		sunni_islamism = {
+			popularity = 0
+		}
+		
+		authoritarianism = {
+			popularity = 0
+		}
+		
+		conservatism = { 
+			popularity = 58.61
+		}
+
+		liberalism = {
+			popularity = 24.21
+		}
+		
+		socialism = {
+			popularity = 17.18
+		}
+		
+		monarchism = {
+			popularity = 0
+		}
+	}
+	
+	ruling_party = conservatism
+	last_election = "2013.9.21"
+	election_frequency = 48
+	elections_allowed = yes
+}
+
+create_country_leader = {
+	name = "Masoud Barzani"
+	picture = "Masoud_Barzani.jpg"
+	ideology = conservative
+}
+
+create_country_leader = {
+	name = "Jalal Talabani"
+	picture = "Jalal_Talabani.jpg"
+	ideology = social_democratic
+}
+
+create_country_leader = {
+	name = "Nawshirwan Mustafa"
+	picture = "Nawshirwan_Mustafa.png"
+	ideology = social_liberal
+}

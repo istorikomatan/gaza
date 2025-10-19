@@ -1,0 +1,15 @@
+state = { 
+	id = 409 
+	name = "STATE_409" 
+	manpower = 21200 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = TRK 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = TRK 
+	}
+	provinces = { 3636 }
+}

@@ -1,0 +1,15 @@
+state = { 
+	id = 530 
+	name = "STATE_530" 
+	manpower = 89595 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = RMN 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = RMN 
+	}
+	provinces = { 1490 }
+}

@@ -1,0 +1,7 @@
+state = { 
+	id = 526 
+	name = "STATE_526" 
+	manpower = 0 
+	buildings_max_level_factor = 1 
+	provinces = { 1512 }
+}

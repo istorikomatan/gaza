@@ -1,0 +1,10 @@
+{
+  "useCustomSavePatterns": true,
+  "exportRiversMapWithWaterPixels": true,
+  "generateNormalMap": true,
+  "normalMapStrengthV2": 25.0,
+  "normalMapBlur": 0.8,
+  "wipsEnabled": [],
+  "MAP_SCALE_PIXEL_TO_KM": 7.114,
+  "WATER_HEIGHT": 9.5
+}

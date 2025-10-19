@@ -1,0 +1,15 @@
+state = { 
+	id = 764 
+	name = "STATE_764" 
+	manpower = 2181061 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = EGT 
+		
+		buildings = { 
+			infrastructure = 1 }
+		
+		add_core_of = EGT 
+	}
+	provinces = { 4092 4093 4094 4095 4096 4097 4098 4099 4100 4101 4102 }
+}

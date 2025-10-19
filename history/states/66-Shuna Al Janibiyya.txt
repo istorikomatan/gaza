@@ -1,0 +1,17 @@
+state = { 
+	id = 66 
+	name = "STATE_66" 
+	manpower = 0 
+	buildings_max_level_factor = 1 
+	history = { 
+		owner = JRD 
+		
+		buildings = { 
+			dockyard = 2 
+			infrastructure = 1 
+		}
+		
+		add_core_of = JRD 
+	}
+	provinces = { 880 881 908 919 932 947 957 973 974 1007 }
+}
